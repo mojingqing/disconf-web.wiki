@@ -18,3 +18,10 @@ Welcome to the disconf-web wiki!
 	- application.properties (应用配置）
 
 都换成自己实际搭建对外开放的地址。
+
+更多详情，请看开源作者的主页https://github.com/knightliao/disconf
+使用文档：https://disconf.readthedocs.io/zh_CN/latest/
+
+上面描写的很详细了，就不重复说明了。
+
+
