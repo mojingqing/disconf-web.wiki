@@ -17,4 +17,4 @@ Welcome to the disconf-web wiki!
 	- zoo.properties (Zookeeper配置)
 	- application.properties (应用配置）
 
-都缓冲自己实际搭建对外开放的地址。
+都换成自己实际搭建对外开放的地址。
